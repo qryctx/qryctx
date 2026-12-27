@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: qryctx/contribution-garden@v1
         with:
-          theme: spring
+          theme: auto
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
