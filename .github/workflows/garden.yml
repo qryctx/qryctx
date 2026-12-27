@@ -12,9 +12,10 @@ jobs:
       - uses: qryctx/contribution-garden@v1
         with:
           theme: auto
+          dark-output: garden-dark.svg
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add garden.svg
+          git add garden.svg garden-dark.svg
           git commit -m "🌱 garden update" || exit 0
           git push
