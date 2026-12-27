@@ -2,7 +2,10 @@
 
 I build small, delightful open-source things.
 
-![My contribution garden](garden.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="garden-dark.svg">
+  <img alt="My contribution garden" src="garden.svg">
+</picture>
 
 🌱 This garden grows from my GitHub contributions, powered by [Contribution Garden](https://github.com/qryctx/contribution-garden) — busy days bloom, quiet days rest.
 
