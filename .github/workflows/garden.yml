@@ -1,0 +1,20 @@
+name: Contribution Garden
+on:
+  schedule: [{ cron: "17 3 * * *" }]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: qryctx/contribution-garden@v1
+        with:
+          theme: spring
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add garden.svg
+          git commit -m "🌱 garden update" || exit 0
+          git push
